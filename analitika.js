@@ -1,7 +1,7 @@
 // Google Analytics 4: ielādējas tikai pēc apmeklētāja piekrišanas.
 // Kamēr GA_ID ir tukšs, nekas nenotiek un josla netiek rādīta.
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-9VKBL91XLB';
   if (!GA_ID) return;
 
   var KEY = 'db-sikdatnes';
